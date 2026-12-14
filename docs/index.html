@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کانفیگ رایگان V2Ray — تست‌شده</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+<style>
+  :root{--bg:#0f1216;--card:#171b21;--line:#262c35;--text:#e8ecf1;--mute:#8b95a3;--acc:#4f8cff;--ok:#2fbf71;--warn:#e5a33a;--bad:#e5534b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.7}
+  .wrap{max-width:860px;margin:0 auto;padding:20px 14px 60px}
+  h1{font-size:1.45rem;margin:0 0 4px}
+  .sub{color:var(--mute);font-size:.9rem;margin:0}
+  .stats{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.85rem;color:var(--mute)}
+  .stat b{color:var(--text);font-size:1rem;margin-left:4px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+  .card h2{margin:0 0 4px;font-size:1.1rem}
+  .card p{margin:0 0 12px;color:var(--mute);font-size:.88rem}
+  .btns{display:flex;gap:8px;flex-wrap:wrap}
+  .btn{appearance:none;border:0;border-radius:10px;padding:11px 14px;font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;color:#fff}
+  .b-hid{background:#6c4cf5}.b-v2{background:#1f8a5b}.b-copy{background:#2a313b;color:var(--text)}
+  .btn:active{transform:scale(.97)}
+  .mirror{display:flex;gap:6px;align-items:center;font-size:.85rem;color:var(--mute);flex-wrap:wrap}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+  .seg button{background:transparent;border:0;color:var(--mute);padding:6px 12px;font:inherit;cursor:pointer}
+  .seg button.on{background:var(--acc);color:#fff}
+  .toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:22px 0 8px}
+  .toolbar h2{margin:0;font-size:1.1rem}
+  select{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:6px 10px;font:inherit}
+  .list{display:flex;flex-direction:column;gap:8px}
+  .row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center}
+  .rank{width:32px;height:32px;border-radius:8px;background:#222934;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+  .meta{min-width:0}
+  .meta .t{font-weight:600}
+  .meta .s{font-size:.82rem;color:var(--mute);direction:ltr;text-align:right}
+  .pill{display:inline-block;border-radius:6px;padding:0 6px;font-size:.78rem;margin-left:4px;background:#222934;color:var(--mute)}
+  .g{color:var(--ok)}.y{color:var(--warn)}.r{color:var(--bad)}
+  .act{display:flex;gap:6px}
+  .act .btn{padding:7px 10px;font-size:.82rem}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:10px}
+  summary{cursor:pointer;font-weight:600}
+  details ol{padding-right:18px;margin:8px 0 0;color:#c9d1db;font-size:.9rem}
+  .note{font-size:.84rem;color:var(--mute);margin-top:18px}
+  .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#000c;color:#fff;padding:8px 16px;border-radius:10px;font-size:.9rem;opacity:0;transition:.2s;pointer-events:none}
+  .toast.show{opacity:1}
+  @media (max-width:520px){.row{grid-template-columns:auto 1fr}.act{grid-column:1/-1}.act .btn{flex:1;justify-content:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>⚡ کانفیگ‌های رایگان V2Ray</h1>
+  <p class="sub">جمع‌آوری خودکار هر ۳ ساعت، با تست پینگ واقعی و تست سرعت — <span id="updated">…</span></p>
+
+  <div class="stats">
+    <div class="stat">تست‌شده <b id="s-tested">–</b></div>
+    <div class="stat">سالم <b id="s-working">–</b></div>
+    <div class="stat">تست سرعت <b id="s-speed">–</b></div>
+  </div>
+
+  <div class="mirror">
+    دانلود لیست از:
+    <span class="seg" id="mirror">
+      <button data-m="raw" class="on">گیت‌هاب</button>
+      <button data-m="cdn">jsDelivr (اگه گیت‌هاب باز نشد)</button>
+    </span>
+  </div>
+
+  <div class="card">
+    <h2>⚡ سریع‌ترین‌ها <span class="pill" id="c-fast"></span></h2>
+    <p>بیشترین سرعت دانلود در تست. با هر بار «آپدیت» در برنامه، لیست جدید می‌آید.</p>
+    <div class="btns">
+      <a class="btn b-hid" data-add="hiddify" data-list="fast">➕ افزودن به Hiddify</a>
+      <a class="btn b-v2" data-add="v2rayng" data-list="fast">➕ افزودن به v2rayNG</a>
+      <button class="btn b-copy" data-copy-sub="fast">📋 کپی لینک</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✅ همهٔ کانفیگ‌های سالم <span class="pill" id="c-all"></span></h2>
+    <p>همهٔ کانفیگ‌هایی که تست پینگ را رد کردند، از کم‌پینگ به پرپینگ.</p>
+    <div class="btns">
+      <a class="btn b-hid" data-add="hiddify" data-list="all">➕ افزودن به Hiddify</a>
+      <a class="btn b-v2" data-add="v2rayng" data-list="all">➕ افزودن به v2rayNG</a>
+      <button class="btn b-copy" data-copy-sub="all">📋 کپی لینک</button>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <h2>🏆 رتبه‌بندی سرعت</h2>
+    <select id="proto"><option value="">همهٔ پروتکل‌ها</option></select>
+  </div>
+  <div class="list" id="list"><div class="sub">در حال بارگذاری…</div></div>
+
+  <details>
+    <summary>دکمه کار نکرد؟ افزودن دستی</summary>
+    <ol>
+      <li>دکمهٔ «📋 کپی لینک» را بزنید.</li>
+      <li><b>Hiddify:</b> دکمهٔ ➕ بالای صفحه ← «افزودن از کلیپ‌بورد».</li>
+      <li><b>v2rayNG:</b> منوی ☰ ← Subscription group settings ← ➕ ← لینک را در URL بچسبانید و ذخیره کنید ← در صفحهٔ اصلی منوی ⋮ ← Update subscription.</li>
+      <li>بعد در برنامه تست پینگ (Real delay) بگیرید و به کمترین عدد وصل شوید.</li>
+    </ol>
+  </details>
+
+  <p class="note">⚠️ تست‌ها روی سرورهای گیت‌هاب (خارج از ایران) انجام می‌شوند؛ برای همین داخل برنامه هم یک بار تست پینگ بگیرید. این سرورها عمومی‌اند — برای بانکداری و کارهای حساس استفاده نکنید.</p>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+let DATA = null, MIRROR = "raw";
+try { MIRROR = localStorage.getItem("mirror") || "raw"; } catch (e) {}
+
+const $ = s => document.querySelector(s);
+const enc = s => encodeURIComponent(s);
+const flag = cc => (cc && cc.length === 2 && /^[A-Z]{2}$/.test(cc) && cc !== "XX" && cc !== "T1")
+  ? String.fromCodePoint(...[...cc].map(c => 0x1F1E6 + c.charCodeAt(0) - 65)) : "🏳️";
+
+function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("show"); setTimeout(()=>el.classList.remove("show"),1600); }
+
+async function copy(text){
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) {
+    const ta=document.createElement("textarea"); ta.value=text; document.body.appendChild(ta);
+    ta.select(); document.execCommand("copy"); ta.remove();
+  }
+  toast("کپی شد ✓");
+}
+
+function subUrl(list, b64){ const s = DATA.subs[list]; return s[MIRROR + (b64 ? "_b64" : "")]; }
+
+const NAMES = { fast: "Free-V2Ray-Fast", all: "Free-V2Ray-All" };
+function addLink(app, list){
+  if (app === "hiddify") return "hiddify://import/" + subUrl(list, false) + "#" + enc(NAMES[list]);
+  // v2rayNG decodes the url parameter twice, so it is encoded twice
+  return "v2rayng://install-sub?url=" + enc(enc(subUrl(list, true))) + "#" + NAMES[list];
+}
+
+function refreshButtons(){
+  document.querySelectorAll("[data-add]").forEach(a => a.href = addLink(a.dataset.add, a.dataset.list));
+  document.querySelectorAll("#mirror button").forEach(b => b.classList.toggle("on", b.dataset.m === MIRROR));
+}
+
+function cls(v, good, mid){ return v <= good ? "g" : v <= mid ? "y" : "r"; }
+
+function render(){
+  const p = $("#proto").value;
+  const rows = DATA.configs.filter(c => !p || c.proto === p);
+  $("#list").innerHTML = rows.map(c => `
+    <div class="row">
+      <div class="rank">${c.rank}</div>
+      <div class="meta">
+        <div class="t">${flag(c.cc)} ${c.cc || "??"} <span class="pill">${c.proto}</span></div>
+        <div class="s">
+          <span class="${cls(c.delay, 400, 900)}">${c.delay} ms</span>
+          ${c.down ? ` · ⬇ <span class="${c.down >= 20 ? "g" : c.down >= 5 ? "y" : "r"}">${c.down} Mbps</span>` : ""}
+          ${c.up ? ` · ⬆ ${c.up} Mbps` : ""}
+        </div>
+      </div>
+      <div class="act">
+        <button class="btn b-copy" data-copy="${c.rank}">📋 کپی</button>
+        <a class="btn b-v2" href="v2rayng://install-config?url=${enc(enc(c.named_link))}">v2rayNG</a>
+      </div>
+    </div>`).join("") || '<div class="sub">چیزی پیدا نشد.</div>';
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.m) { MIRROR = t.dataset.m; try { localStorage.setItem("mirror", MIRROR); } catch (e) {} refreshButtons(); }
+  if (t.dataset.copySub) copy(subUrl(t.dataset.copySub, false));
+  if (t.dataset.copy) copy(DATA.configs.find(c => String(c.rank) === t.dataset.copy).named_link);
+});
+$("#proto").addEventListener("change", render);
+
+fetch("data.json?t=" + Date.now()).then(r => r.json()).then(d => {
+  DATA = d;
+  $("#updated").textContent = "آخرین به‌روزرسانی: " + d.updated + " (تهران)";
+  $("#s-tested").textContent = d.stats.tested;
+  $("#s-working").textContent = d.stats.working;
+  $("#s-speed").textContent = d.stats.speed_tested;
+  $("#c-fast").textContent = d.subs.fast.count + " کانفیگ";
+  $("#c-all").textContent = d.subs.all.count + " کانفیگ";
+  [...new Set(d.configs.map(c => c.proto))].sort().forEach(p => $("#proto").insertAdjacentHTML("beforeend", `<option>${p}</option>`));
+  refreshButtons(); render();
+}).catch(() => { $("#list").innerHTML = '<div class="sub">هنوز اولین تست انجام نشده — چند دقیقه بعد دوباره سر بزنید.</div>'; });
+</script>
+</body>
+</html>

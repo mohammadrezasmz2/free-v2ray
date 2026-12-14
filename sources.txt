@@ -1,0 +1,24 @@
+# منابع کانفیگ رایگان — هر خط یک منبع
+# لینک http(s): فایل خام یا سابسکریپشن (متن ساده یا base64)
+# tg:نام_کانال : کانال عمومی تلگرام (از t.me/s/ خوانده می‌شود)
+# خط‌هایی که با # شروع می‌شوند نادیده گرفته می‌شوند
+
+# Freedom-V2Ray (MahanKenway) — هر ۲ ساعت آپدیت
+https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/mix.txt
+
+# 0xRadikal (از لیست mehdirzfx/v2ray-sub) — تست‌شده و سریع
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt
+
+# SoliSpirit — منبع ابزار IRCF tconfig (جمع‌آوری از کانال‌های تلگرام)
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
+
+# SiNAVM — ساب‌لینک‌های Xray
+https://raw.githubusercontent.com/sinavm/SVM/main/lite/subscriptions/xray/normal/alive-fast
+https://raw.githubusercontent.com/sinavm/SVM/main/lite/subscriptions/xray/normal/alive-stable
+https://raw.githubusercontent.com/sinavm/SVM/main/subscriptions/xray/normal/reality
+
+# کانال‌های تلگرام
+tg:OnlineVpnConfigs
+tg:proxyvpn_azad_v2ray
