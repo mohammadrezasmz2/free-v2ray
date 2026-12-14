@@ -1,0 +1,80 @@
+name: Update free configs
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch:         # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - sources.txt
+      - scripts/**
+      - .github/workflows/update.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-configs
+  cancel-in-progress: false
+
+env:
+  XK_VERSION: v11.6.0
+  XRAY_KNIFE_NO_PROGRESS: "1"
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect configs from sources
+        run: python scripts/collect.py
+
+      - name: Install xray-knife (tester)
+        run: |
+          curl -fsSL -o xk.zip "https://github.com/lilendian0x00/xray-knife/releases/download/${XK_VERSION}/Xray-knife-linux-64.zip"
+          unzip -o -q xk.zip -d xk
+          chmod +x xk/xray-knife
+          ./xk/xray-knife --version || true
+
+      - name: Real-delay test (all candidates)
+        run: |
+          ./xk/xray-knife http -f work/candidates.txt \
+            --prescan --prescan-timeout 2500 \
+            -t 100 -d 3000 --max-passed 400 \
+            -x json -o work/results.json || true
+          test -s work/results.json || echo "[]" > work/results.json
+
+      - name: Pick best by delay
+        run: python scripts/build.py pick
+
+      - name: Speed test (best ones)
+        run: |
+          ./xk/xray-knife http -f work/top.txt \
+            -t 8 -d 5000 -S --amount 3000 --speedtest-timeout 12 \
+            -x json -o work/speed.json || true
+
+      - name: Build subscriptions, page and README
+        run: python scripts/build.py build
+
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sub docs README.md
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "update configs $(TZ=Asia/Tehran date +'%Y-%m-%d %H:%M')"
+          git pull --rebase --autostash || true
+          git push
+
+      - name: Refresh CDN mirror
+        run: |
+          for f in fast.txt fast_b64.txt all.txt all_b64.txt; do
+            curl -s -m 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/sub/$f" > /dev/null || true
+          done
