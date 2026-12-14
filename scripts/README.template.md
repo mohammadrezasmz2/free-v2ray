@@ -14,7 +14,7 @@
 
 سرور یاب همین کانفیگ‌ها را **روی اینترنت خود گوشی** دوباره تست می‌کند. هسته Xray داخل برنامه است و از داخل هر سرور واقعاً سایت تلگرام را باز می‌کند. فقط سرورهایی که کار می‌کنند می‌مانند و با یک لمس در Hiddify، Happ یا v2rayNG باز می‌شوند.
 
-👈 **[دانلود APK از بخش Releases](https://github.com/mohammadrezasmz2/free-v2ray/releases/latest)** · [سورس و توضیحات](android/)
+👈 **[دانلود مستقیم APK](https://github.com/mohammadrezasmz2/free-v2ray/raw/apk/ServerYab.apk)** (حدود ۴۲ مگابایت، اندروید ۵ به بالا) · [سورس و توضیحات](android/)
 
 ## 🔗 لینک‌های سابسکریپشن
 

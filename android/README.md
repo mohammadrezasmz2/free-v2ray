@@ -6,7 +6,7 @@
 
 تست‌های این مخزن روی سرورهای گیت‌هاب (خارج از ایران) انجام می‌شوند. سرور یاب همان کانفیگ‌ها را از داخل ایران و روی همان اینترنتی که گوشی به آن وصل است (وای‌فای یا دیتا) دوباره تست می‌کند.
 
-**دانلود:** فایل APK را از بخش [Releases](https://github.com/mohammadrezasmz2/free-v2ray/releases) بگیرید.
+**دانلود:** [ServerYab.apk](https://github.com/mohammadrezasmz2/free-v2ray/raw/apk/ServerYab.apk). آخرین نسخه همیشه در شاخه [`apk`](https://github.com/mohammadrezasmz2/free-v2ray/tree/apk) است.
 
 ## چطور تست می‌کند
 
