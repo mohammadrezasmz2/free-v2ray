@@ -14,10 +14,8 @@ https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt
 # SoliSpirit — منبع ابزار IRCF tconfig (جمع‌آوری از کانال‌های تلگرام)
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
 
-# SiNAVM — ساب‌لینک‌های Xray
-https://raw.githubusercontent.com/sinavm/SVM/main/lite/subscriptions/xray/normal/alive-fast
-https://raw.githubusercontent.com/sinavm/SVM/main/lite/subscriptions/xray/normal/alive-stable
-https://raw.githubusercontent.com/sinavm/SVM/main/subscriptions/xray/normal/reality
+# SiNAVM — مخزن اصلی (sinavm/SVM) حذف شده و لینک‌هایش 404 می‌دهند؛ این آینه‌اش در 10Dream/sub-mod است
+https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/sinavm-SVM-vless.txt
 
 # کانال‌های تلگرام
 tg:OnlineVpnConfigs
