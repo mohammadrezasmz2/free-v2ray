@@ -1,0 +1,5 @@
+build/
+native/
+*.jks
+*.keystore
+*.apk
