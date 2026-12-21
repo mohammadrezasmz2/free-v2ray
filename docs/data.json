@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 14:21",
+ "updated": "2026-12-22 00:40",
  "repo": "mohammadrezasmz2/free-v2ray",
  "page": "https://mohammadrezasmz2.github.io/free-v2ray/",
  "subs": {
@@ -19,1010 +19,1010 @@
   }
  },
  "stats": {
-  "tested": 1255,
-  "working": 401,
+  "tested": 1305,
+  "working": 400,
   "speed_tested": 80
  },
  "configs": [
   {
    "rank": 1,
-   "name": "🇺🇸 US | 39ms | 664.6Mbps | #1",
-   "proto": "vless·reality",
+   "name": "🇺🇸 US | 44ms | 649.4Mbps | #1",
+   "proto": "vmess",
    "cc": "US",
-   "delay": 39,
-   "down": 664.6,
-   "up": 359.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.230.230.16:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2039ms%20%7C%20664.6Mbps%20%7C%20%231"
+   "delay": 44,
+   "down": 649.4,
+   "up": 123.2,
+   "named_link": "vmess://eyJhZGQiOiAiNDUuODYuNTEuMTciLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4e68J+HuCBVUyB8IDQ0bXMgfCA2NDkuNE1icHMgfCAjMSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRjE1MDBBIn0="
   },
   {
    "rank": 2,
-   "name": "🇺🇸 US | 34ms | 586.8Mbps | #2",
+   "name": "🇺🇸 US | 41ms | 592.4Mbps | #2",
    "proto": "vless·reality",
    "cc": "US",
-   "delay": 34,
-   "down": 586.8,
-   "up": 392.0,
-   "named_link": "vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&security=reality&sid=f79125b987dc2e81&sni=www.python.org&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2034ms%20%7C%20586.8Mbps%20%7C%20%232"
+   "delay": 41,
+   "down": 592.4,
+   "up": 292.1,
+   "named_link": "vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?flow=xtls-rprx-vision&fp=firefox&host=www.python.org&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&security=reality&sid=f79125b987dc2e81&sni=www.python.org&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2041ms%20%7C%20592.4Mbps%20%7C%20%232"
   },
   {
    "rank": 3,
-   "name": "🇺🇸 US | 42ms | 589.7Mbps | #3",
-   "proto": "vmess",
+   "name": "🇺🇸 US | 37ms | 549.3Mbps | #3",
+   "proto": "shadowsocks",
    "cc": "US",
-   "delay": 42,
-   "down": 589.7,
-   "up": 333.8,
-   "named_link": "vmess://eyJhZGQiOiAiNDUuODYuNTEuNiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxMTM3MSIsICJwcyI6ICLwn4e68J+HuCBVUyB8IDQybXMgfCA1ODkuN01icHMgfCAjMyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0="
+   "delay": 37,
+   "down": 549.3,
+   "up": 203.6,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2037ms%20%7C%20549.3Mbps%20%7C%20%233"
   },
   {
    "rank": 4,
-   "name": "🇺🇸 US | 38ms | 532Mbps | #4",
+   "name": "🇺🇸 US | 66ms | 304.4Mbps | #4",
    "proto": "vmess",
    "cc": "US",
-   "delay": 38,
-   "down": 532.0,
-   "up": 330.5,
-   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAzOG1zIHwgNTMyTWJwcyB8ICM0IiwgImFkZCI6ICI0MC4xNjAuMTIuMTY4IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
+   "delay": 66,
+   "down": 304.4,
+   "up": 112.4,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgNjZtcyB8IDMwNC40TWJwcyB8ICM0IiwgImFkZCI6ICIxNzMuMjMyLjE4Ni4yNCIsICJwb3J0IjogMTEzNzEsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwNTlCMTkifQ=="
   },
   {
    "rank": 5,
-   "name": "🇺🇸 US | 42ms | 488.4Mbps | #5",
-   "proto": "shadowsocks",
+   "name": "🇺🇸 US | 68ms | 302.7Mbps | #5",
+   "proto": "vless·reality",
    "cc": "US",
-   "delay": 42,
-   "down": 488.4,
-   "up": 235.6,
-   "named_link": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@40.160.86.43:8388#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2042ms%20%7C%20488.4Mbps%20%7C%20%235"
+   "delay": 68,
+   "down": 302.7,
+   "up": 220.1,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.155.103.207:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2068ms%20%7C%20302.7Mbps%20%7C%20%235"
   },
   {
    "rank": 6,
-   "name": "🇺🇸 US | 37ms | 402.7Mbps | #6",
-   "proto": "shadowsocks",
+   "name": "🇺🇸 US | 70ms | 285.8Mbps | #6",
+   "proto": "vless·reality",
    "cc": "US",
-   "delay": 37,
-   "down": 402.7,
-   "up": 385.2,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.69:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2037ms%20%7C%20402.7Mbps%20%7C%20%236"
+   "delay": 70,
+   "down": 285.8,
+   "up": 66.9,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.116.33.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2070ms%20%7C%20285.8Mbps%20%7C%20%236"
   },
   {
    "rank": 7,
-   "name": "🇺🇸 US | 40ms | 368.5Mbps | #7",
-   "proto": "shadowsocks",
+   "name": "🇺🇸 US | 64ms | 280.1Mbps | #7",
+   "proto": "vmess",
    "cc": "US",
-   "delay": 40,
-   "down": 368.5,
-   "up": 350.3,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.103:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2040ms%20%7C%20368.5Mbps%20%7C%20%237"
+   "delay": 64,
+   "down": 280.1,
+   "up": 62.7,
+   "named_link": "vmess://eyJhZGQiOiAiMTczLjIzMi4xODYuMjQiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjExMzcxIiwgInBzIjogIvCfh7rwn4e4IFVTIHwgNjRtcyB8IDI4MC4xTWJwcyB8ICM3IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0="
   },
   {
    "rank": 8,
-   "name": "🇺🇸 US | 39ms | 366Mbps | #8",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 39,
-   "down": 366.0,
-   "up": 266.1,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMzltcyB8IDM2Nk1icHMgfCAjOCIsICJhZGQiOiAiMzguMTA3LjIyNi41IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogIiIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDk0M0ZBRSJ9"
-  },
-  {
-   "rank": 9,
-   "name": "🇺🇸 US | 41ms | 357.2Mbps | #9",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 41,
-   "down": 357.2,
-   "up": 176.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.176.180:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2041ms%20%7C%20357.2Mbps%20%7C%20%239"
-  },
-  {
-   "rank": 10,
-   "name": "🇺🇸 US | 41ms | 327.6Mbps | #10",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 41,
-   "down": 327.6,
-   "up": 340.3,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.86.135.125:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2041ms%20%7C%20327.6Mbps%20%7C%20%2310"
-  },
-  {
-   "rank": 11,
-   "name": "🇺🇸 US | 77ms | 314.5Mbps | #11",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 77,
-   "down": 314.5,
-   "up": 231.9,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.155.103.207:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2077ms%20%7C%20314.5Mbps%20%7C%20%2311"
-  },
-  {
-   "rank": 12,
-   "name": "🇺🇸 US | 36ms | 298.5Mbps | #12",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 36,
-   "down": 298.5,
-   "up": 305.6,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.122.94:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2036ms%20%7C%20298.5Mbps%20%7C%20%2312"
-  },
-  {
-   "rank": 13,
-   "name": "🇺🇸 US | 74ms | 303Mbps | #13",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 74,
-   "down": 303.0,
-   "up": 232.8,
-   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCA3NG1zIHwgMzAzTWJwcyB8ICMxMyIsICJhZGQiOiAiMTg1LjE1NS4xMDMuNiIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0="
-  },
-  {
-   "rank": 14,
-   "name": "🇺🇸 US | 51ms | 267.4Mbps | #14",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 51,
-   "down": 267.4,
-   "up": 286.5,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@66.163.122.94:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2051ms%20%7C%20267.4Mbps%20%7C%20%2314"
-  },
-  {
-   "rank": 15,
-   "name": "🇺🇸 US | 37ms | 256.5Mbps | #15",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 37,
-   "down": 256.5,
-   "up": 290.8,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.237:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2037ms%20%7C%20256.5Mbps%20%7C%20%2315"
-  },
-  {
-   "rank": 16,
-   "name": "🇺🇸 US | 98ms | 266.6Mbps | #16",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 98,
-   "down": 266.6,
-   "up": 172.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2098ms%20%7C%20266.6Mbps%20%7C%20%2316"
-  },
-  {
-   "rank": 17,
-   "name": "🇺🇸 US | 40ms | 228.8Mbps | #17",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 40,
-   "down": 228.8,
-   "up": 155.5,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.111:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2040ms%20%7C%20228.8Mbps%20%7C%20%2317"
-  },
-  {
-   "rank": 18,
-   "name": "🇺🇸 US | 29ms | 221.6Mbps | #18",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 29,
-   "down": 221.6,
-   "up": 121.3,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.39:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2029ms%20%7C%20221.6Mbps%20%7C%20%2318"
-  },
-  {
-   "rank": 19,
-   "name": "🇺🇸 US | 106ms | 236.4Mbps | #19",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 106,
-   "down": 236.4,
-   "up": 75.5,
-   "named_link": "vmess://eyJhZGQiOiAiMzguOTEuMTAwLjY5IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDU2NUFBNCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMjcwLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMDZtcyB8IDIzNi40TWJwcyB8ICMxOSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0="
-  },
-  {
-   "rank": 20,
-   "name": "🇺🇸 US | 42ms | 210.4Mbps | #20",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 42,
-   "down": 210.4,
-   "up": 157.7,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.154.136.150:52014?flow=xtls-rprx-vision&fp=firefox&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2042ms%20%7C%20210.4Mbps%20%7C%20%2320"
-  },
-  {
-   "rank": 21,
-   "name": "🇺🇸 US | 104ms | 202.1Mbps | #21",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 104,
-   "down": 202.1,
-   "up": 172.2,
-   "named_link": "vmess://eyJhZGQiOiAiMTQyLjIwMi40OC44NyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyNjlCOTYiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4e68J+HuCBVUyB8IDEwNG1zIHwgMjAyLjFNYnBzIHwgIzIxIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
-  },
-  {
-   "rank": 22,
-   "name": "🇺🇸 US | 41ms | 189.8Mbps | #22",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 41,
-   "down": 189.8,
-   "up": 185.4,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.233:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2041ms%20%7C%20189.8Mbps%20%7C%20%2322"
-  },
-  {
-   "rank": 23,
-   "name": "🇺🇸 US | 79ms | 196Mbps | #23",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 79,
-   "down": 196.0,
-   "up": 149.1,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.50.179.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2079ms%20%7C%20196Mbps%20%7C%20%2323"
-  },
-  {
-   "rank": 24,
-   "name": "🇺🇸 US | 89ms | 189.9Mbps | #24",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 89,
-   "down": 189.9,
-   "up": 178.3,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.85.149:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2089ms%20%7C%20189.9Mbps%20%7C%20%2324"
-  },
-  {
-   "rank": 25,
-   "name": "🇺🇸 US | 98ms | 191.1Mbps | #25",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 98,
-   "down": 191.1,
-   "up": 157.4,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgOThtcyB8IDE5MS4xTWJwcyB8ICMyNSIsICJhZGQiOiAiMTY5LjE5Ny4xNDEuMjMxIiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogIiIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDNBQTVGQyJ9"
-  },
-  {
-   "rank": 26,
-   "name": "🇺🇸 US | 90ms | 189.1Mbps | #26",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 90,
-   "down": 189.1,
-   "up": 133.0,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.42:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2090ms%20%7C%20189.1Mbps%20%7C%20%2326"
-  },
-  {
-   "rank": 27,
-   "name": "🇺🇸 US | 91ms | 185.3Mbps | #27",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 91,
-   "down": 185.3,
-   "up": 156.1,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.148:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2091ms%20%7C%20185.3Mbps%20%7C%20%2327"
-  },
-  {
-   "rank": 28,
-   "name": "🇺🇸 US | 38ms | 174.7Mbps | #28",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 38,
-   "down": 174.7,
-   "up": 171.0,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.86.135.35:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2038ms%20%7C%20174.7Mbps%20%7C%20%2328"
-  },
-  {
-   "rank": 29,
-   "name": "🇺🇸 US | 97ms | 183.7Mbps | #29",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 97,
-   "down": 183.7,
-   "up": 148.0,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.53:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2097ms%20%7C%20183.7Mbps%20%7C%20%2329"
-  },
-  {
-   "rank": 30,
-   "name": "🇺🇸 US | 108ms | 177.5Mbps | #30",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 108,
-   "down": 177.5,
-   "up": 144.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.17.98:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20108ms%20%7C%20177.5Mbps%20%7C%20%2330"
-  },
-  {
-   "rank": 31,
-   "name": "🇺🇸 US | 31ms | 145.5Mbps | #31",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 31,
-   "down": 145.5,
-   "up": 163.8,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.157:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2031ms%20%7C%20145.5Mbps%20%7C%20%2331"
-  },
-  {
-   "rank": 32,
-   "name": "🇺🇸 US | 90ms | 153.6Mbps | #32",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 90,
-   "down": 153.6,
-   "up": 82.3,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.57:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2090ms%20%7C%20153.6Mbps%20%7C%20%2332"
-  },
-  {
-   "rank": 33,
-   "name": "🇺🇸 US | 42ms | 146Mbps | #33",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 42,
-   "down": 146.0,
-   "up": 108.9,
-   "named_link": "vmess://eyJhZGQiOiAiNjcuMjIwLjk1LjIwNSIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgODhCQTYyIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6IDExMzcxLCAicHMiOiAi8J+HuvCfh7ggVVMgfCA0Mm1zIHwgMTQ2TWJwcyB8ICMzMyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIifQ=="
-  },
-  {
-   "rank": 34,
-   "name": "🇺🇸 US | 108ms | 151.9Mbps | #34",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 108,
-   "down": 151.9,
-   "up": 83.3,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTA4bXMgfCAxNTEuOU1icHMgfCAjMzQiLCAiYWRkIjogIjM4LjEyOC42Ni4yNDEiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAiIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgN0REOEMwIn0="
-  },
-  {
-   "rank": 35,
-   "name": "🇺🇸 US | 105ms | 150.6Mbps | #35",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 105,
-   "down": 150.6,
-   "up": 52.2,
-   "named_link": "vmess://eyJhZGQiOiAiMzguNjQuMTM4LjE4NyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNjREMkY4IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4e68J+HuCBVUyB8IDEwNW1zIHwgMTUwLjZNYnBzIHwgIzM1IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9"
-  },
-  {
-   "rank": 36,
-   "name": "🇨🇦 CA | 71ms | 144.3Mbps | #36",
-   "proto": "shadowsocks",
-   "cc": "CA",
-   "delay": 71,
-   "down": 144.3,
-   "up": 91.5,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.16.9:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%2071ms%20%7C%20144.3Mbps%20%7C%20%2336"
-  },
-  {
-   "rank": 37,
-   "name": "🇺🇸 US | 111ms | 148.6Mbps | #37",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 111,
-   "down": 148.6,
-   "up": 113.5,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTExbXMgfCAxNDguNk1icHMgfCAjMzciLCAiYWRkIjogIjM4LjEyOC42Ni4yMTIiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzQzc5MEQifQ=="
-  },
-  {
-   "rank": 38,
-   "name": "🇺🇸 US | 82ms | 144.4Mbps | #38",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 82,
-   "down": 144.4,
-   "up": 70.1,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.157:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2082ms%20%7C%20144.4Mbps%20%7C%20%2338"
-  },
-  {
-   "rank": 39,
-   "name": "🇺🇸 US | 36ms | 136.5Mbps | #39",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 36,
-   "down": 136.5,
-   "up": 208.2,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.170:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2036ms%20%7C%20136.5Mbps%20%7C%20%2339"
-  },
-  {
-   "rank": 40,
-   "name": "🇺🇸 US | 112ms | 146.2Mbps | #40",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 112,
-   "down": 146.2,
-   "up": 100.6,
-   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTJtcyB8IDE0Ni4yTWJwcyB8ICM0MCIsICJhZGQiOiAiNDAuMjcuMjE2LjI2IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9"
-  },
-  {
-   "rank": 41,
-   "name": "🇺🇸 US | 107ms | 145.2Mbps | #41",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 107,
-   "down": 145.2,
-   "up": 101.7,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTA3bXMgfCAxNDUuMk1icHMgfCAjNDEiLCAiYWRkIjogIjE2Mi4yNTEuNjAuMTEiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBFMzRDOEEifQ=="
-  },
-  {
-   "rank": 42,
-   "name": "🇺🇸 US | 86ms | 142.2Mbps | #42",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 86,
-   "down": 142.2,
-   "up": 162.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.119:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2086ms%20%7C%20142.2Mbps%20%7C%20%2342"
-  },
-  {
-   "rank": 43,
-   "name": "🇨🇦 CA | 80ms | 141.4Mbps | #43",
-   "proto": "shadowsocks",
-   "cc": "CA",
-   "delay": 80,
-   "down": 141.4,
-   "up": 99.4,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.135:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%2080ms%20%7C%20141.4Mbps%20%7C%20%2343"
-  },
-  {
-   "rank": 44,
-   "name": "🇺🇸 US | 80ms | 140.5Mbps | #44",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 80,
-   "down": 140.5,
-   "up": 57.7,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.121.5:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2080ms%20%7C%20140.5Mbps%20%7C%20%2344"
-  },
-  {
-   "rank": 45,
-   "name": "🇺🇸 US | 89ms | 139.1Mbps | #45",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 89,
-   "down": 139.1,
-   "up": 101.2,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.233:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2089ms%20%7C%20139.1Mbps%20%7C%20%2345"
-  },
-  {
-   "rank": 46,
-   "name": "🇺🇸 US | 84ms | 134.6Mbps | #46",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 84,
-   "down": 134.6,
-   "up": 113.4,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@40.27.216.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2084ms%20%7C%20134.6Mbps%20%7C%20%2346"
-  },
-  {
-   "rank": 47,
-   "name": "🇺🇸 US | 98ms | 136.3Mbps | #47",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 98,
-   "down": 136.3,
-   "up": 121.2,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgOThtcyB8IDEzNi4zTWJwcyB8ICM0NyIsICJhZGQiOiAiMzguOTEuMTAwLjE2MiIsICJwb3J0IjogMTEzNzEsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAiIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQUQyNEFEIn0="
-  },
-  {
-   "rank": 48,
-   "name": "🇺🇸 US | 79ms | 132.6Mbps | #48",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 79,
-   "down": 132.6,
-   "up": 71.6,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.69.247:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2079ms%20%7C%20132.6Mbps%20%7C%20%2348"
-  },
-  {
-   "rank": 49,
-   "name": "🇺🇸 US | 113ms | 133.3Mbps | #49",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 113,
-   "down": 133.3,
-   "up": 90.1,
-   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTNtcyB8IDEzMy4zTWJwcyB8ICM0OSIsICJhZGQiOiAiNDAuMjcuMjE2LjI0IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
-  },
-  {
-   "rank": 50,
-   "name": "🇺🇸 US | 110ms | 132.8Mbps | #50",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 110,
-   "down": 132.8,
-   "up": 91.6,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.79:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20110ms%20%7C%20132.8Mbps%20%7C%20%2350"
-  },
-  {
-   "rank": 51,
-   "name": "🇺🇸 US | 81ms | 128.6Mbps | #51",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 81,
-   "down": 128.6,
-   "up": 108.6,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.100:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2081ms%20%7C%20128.6Mbps%20%7C%20%2351"
-  },
-  {
-   "rank": 52,
-   "name": "🇺🇸 US | 83ms | 128.7Mbps | #52",
+   "name": "🇺🇸 US | 83ms | 264.4Mbps | #8",
    "proto": "shadowsocks",
    "cc": "US",
    "delay": 83,
-   "down": 128.7,
-   "up": 101.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.211:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2083ms%20%7C%20128.7Mbps%20%7C%20%2352"
+   "down": 264.4,
+   "up": 121.8,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2083ms%20%7C%20264.4Mbps%20%7C%20%238"
   },
   {
-   "rank": 53,
-   "name": "🇺🇸 US | 28ms | 122.1Mbps | #53",
+   "rank": 9,
+   "name": "🇺🇸 US | 80ms | 254.8Mbps | #9",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 80,
+   "down": 254.8,
+   "up": 189.7,
+   "named_link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@216.219.92.181:25323?security=reality&encryption=none&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-usa.peregrine-sub.net&sid=9b4f3c3936a17085#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2080ms%20%7C%20254.8Mbps%20%7C%20%239"
+  },
+  {
+   "rank": 10,
+   "name": "🇺🇸 US | 80ms | 252.5Mbps | #10",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 80,
+   "down": 252.5,
+   "up": 162.2,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2080ms%20%7C%20252.5Mbps%20%7C%20%2310"
+  },
+  {
+   "rank": 11,
+   "name": "🇺🇸 US | 77ms | 202.4Mbps | #11",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 77,
+   "down": 202.4,
+   "up": 99.3,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.56.102.36:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2077ms%20%7C%20202.4Mbps%20%7C%20%2311"
+  },
+  {
+   "rank": 12,
+   "name": "🇺🇸 US | 81ms | 193.9Mbps | #12",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 81,
+   "down": 193.9,
+   "up": 6.5,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.56.102.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2081ms%20%7C%20193.9Mbps%20%7C%20%2312"
+  },
+  {
+   "rank": 13,
+   "name": "🇺🇸 US | 47ms | 181.7Mbps | #13",
    "proto": "vmess",
    "cc": "US",
-   "delay": 28,
-   "down": 122.1,
-   "up": 158.7,
-   "named_link": "vmess://eyJhZGQiOiAiNjcuMjIwLjk1LjMiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjE4MDAwIiwgInBzIjogIvCfh7rwn4e4IFVTIHwgMjhtcyB8IDEyMi4xTWJwcyB8ICM1MyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiY29tbXVuaXR5LmZhc3RseS5zdGVhbXN0YXRpYy5jb20iLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ=="
+   "delay": 47,
+   "down": 181.7,
+   "up": 17.4,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgNDdtcyB8IDE4MS43TWJwcyB8ICMxMyIsICJhZGQiOiAiMzguODYuMTM1LjE1OSIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDY0MjhCRSJ9"
   },
   {
-   "rank": 54,
-   "name": "🇨🇦 CA | 88ms | 126.5Mbps | #54",
-   "proto": "shadowsocks",
-   "cc": "CA",
-   "delay": 88,
-   "down": 126.5,
-   "up": 98.4,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.90:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%2088ms%20%7C%20126.5Mbps%20%7C%20%2354"
+   "rank": 14,
+   "name": "🇺🇸 US | 54ms | 178.1Mbps | #14",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 54,
+   "down": 178.1,
+   "up": 17.2,
+   "named_link": "vmess://eyJhZGQiOiAiMTcyLjExMS4zOC4xOTYiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MUVCQUUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDExMzcxLCAicHMiOiAi8J+HuvCfh7ggVVMgfCA1NG1zIHwgMTc4LjFNYnBzIHwgIzE0IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9"
   },
   {
-   "rank": 55,
-   "name": "🇺🇸 US | 92ms | 125.6Mbps | #55",
+   "rank": 15,
+   "name": "🇺🇸 US | 47ms | 176.7Mbps | #15",
    "proto": "shadowsocks",
    "cc": "US",
-   "delay": 92,
-   "down": 125.6,
-   "up": 99.1,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.221:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2092ms%20%7C%20125.6Mbps%20%7C%20%2355"
+   "delay": 47,
+   "down": 176.7,
+   "up": 139.9,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.133:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2047ms%20%7C%20176.7Mbps%20%7C%20%2315"
   },
   {
-   "rank": 56,
-   "name": "🇨🇦 CA | 86ms | 123.6Mbps | #56",
-   "proto": "shadowsocks",
-   "cc": "CA",
-   "delay": 86,
-   "down": 123.6,
-   "up": 66.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.36:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%2086ms%20%7C%20123.6Mbps%20%7C%20%2356"
-  },
-  {
-   "rank": 57,
-   "name": "🇺🇸 US | 79ms | 122.6Mbps | #57",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 79,
-   "down": 122.6,
-   "up": 52.8,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.175.145.21:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2079ms%20%7C%20122.6Mbps%20%7C%20%2357"
-  },
-  {
-   "rank": 58,
-   "name": "🇺🇸 US | 87ms | 122.8Mbps | #58",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 87,
-   "down": 122.8,
-   "up": 114.3,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@40.27.216.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2087ms%20%7C%20122.8Mbps%20%7C%20%2358"
-  },
-  {
-   "rank": 59,
-   "name": "🇺🇸 US | 80ms | 121.7Mbps | #59",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 80,
-   "down": 121.7,
-   "up": 119.2,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@62.169.132.209:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2080ms%20%7C%20121.7Mbps%20%7C%20%2359"
-  },
-  {
-   "rank": 60,
-   "name": "🇨🇦 CA | 90ms | 122.8Mbps | #60",
-   "proto": "shadowsocks",
-   "cc": "CA",
-   "delay": 90,
-   "down": 122.8,
-   "up": 66.6,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.45:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%2090ms%20%7C%20122.8Mbps%20%7C%20%2360"
-  },
-  {
-   "rank": 61,
-   "name": "🇺🇸 US | 80ms | 118.7Mbps | #61",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 80,
-   "down": 118.7,
-   "up": 124.7,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.129.133.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2080ms%20%7C%20118.7Mbps%20%7C%20%2361"
-  },
-  {
-   "rank": 62,
-   "name": "🇺🇸 US | 87ms | 118.8Mbps | #62",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 87,
-   "down": 118.8,
-   "up": 82.3,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2087ms%20%7C%20118.8Mbps%20%7C%20%2362"
-  },
-  {
-   "rank": 63,
-   "name": "🇨🇦 CA | 110ms | 121.3Mbps | #63",
-   "proto": "vless·reality",
-   "cc": "CA",
-   "delay": 110,
-   "down": 121.3,
-   "up": 84.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.16:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%20110ms%20%7C%20121.3Mbps%20%7C%20%2363"
-  },
-  {
-   "rank": 64,
-   "name": "🇺🇸 US | 86ms | 118.2Mbps | #64",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 86,
-   "down": 118.2,
-   "up": 102.2,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.60.30:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2086ms%20%7C%20118.2Mbps%20%7C%20%2364"
-  },
-  {
-   "rank": 65,
-   "name": "🇺🇸 US | 90ms | 117Mbps | #65",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 90,
-   "down": 117.0,
-   "up": 82.6,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.74.86:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2090ms%20%7C%20117Mbps%20%7C%20%2365"
-  },
-  {
-   "rank": 66,
-   "name": "🇺🇸 US | 96ms | 116.2Mbps | #66",
+   "rank": 16,
+   "name": "🇺🇸 US | 96ms | 184.6Mbps | #16",
    "proto": "shadowsocks",
    "cc": "US",
    "delay": 96,
-   "down": 116.2,
-   "up": 88.8,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.140.159:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2096ms%20%7C%20116.2Mbps%20%7C%20%2366"
+   "down": 184.6,
+   "up": 20.9,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.225:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2096ms%20%7C%20184.6Mbps%20%7C%20%2316"
   },
   {
-   "rank": 67,
-   "name": "🇺🇸 US | 91ms | 113.7Mbps | #67",
+   "rank": 17,
+   "name": "🇨🇦 CA | 105ms | 176.2Mbps | #17",
    "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 91,
-   "down": 113.7,
-   "up": 54.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.182.85:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2091ms%20%7C%20113.7Mbps%20%7C%20%2367"
-  },
-  {
-   "rank": 68,
-   "name": "🇺🇸 US | 89ms | 113Mbps | #68",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 89,
-   "down": 113.0,
-   "up": 78.5,
-   "named_link": "vmess://eyJhZGQiOiAiMzguMTEwLjEuMjQ2IiwgImFpZCI6IDAsICJob3N0IjogImRvd24tY2RuLmRpbmd0YWxrLmNvbSIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi94IiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCA4OW1zIHwgMTEzTWJwcyB8ICM2OCIsICJzbmkiOiAiZG93bi1jZG4uZGluZ3RhbGsuY29tIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9"
-  },
-  {
-   "rank": 69,
-   "name": "🇺🇸 US | 105ms | 100.1Mbps | #69",
-   "proto": "shadowsocks",
-   "cc": "US",
+   "cc": "CA",
    "delay": 105,
-   "down": 100.1,
-   "up": 82.2,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.68.134.94:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20105ms%20%7C%20100.1Mbps%20%7C%20%2369"
+   "down": 176.2,
+   "up": 101.7,
+   "named_link": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%20105ms%20%7C%20176.2Mbps%20%7C%20%2317"
   },
   {
-   "rank": 70,
-   "name": "🇺🇸 US | 77ms | 97.3Mbps | #70",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 77,
-   "down": 97.3,
-   "up": 81.0,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2077ms%20%7C%2097.3Mbps%20%7C%20%2370"
-  },
-  {
-   "rank": 71,
-   "name": "🇺🇸 US | 104ms | 97.7Mbps | #71",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 104,
-   "down": 97.7,
-   "up": 73.6,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.88.62.7:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20104ms%20%7C%2097.7Mbps%20%7C%20%2371"
-  },
-  {
-   "rank": 72,
-   "name": "🇺🇸 US | 78ms | 90Mbps | #72",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 78,
-   "down": 90.0,
-   "up": 170.7,
-   "named_link": "vmess://eyJhZGQiOiAiNjcuMjIwLjg1LjQ2IiwgImFpZCI6IDAsICJob3N0IjogImF2Z29iZWF0Lm9yZyIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjE4MDAwIiwgInBzIjogIvCfh7rwn4e4IFVTIHwgNzhtcyB8IDkwTWJwcyB8ICM3MiIsICJzbmkiOiAiYXZnb2JlYXQub3JnIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9"
-  },
-  {
-   "rank": 73,
-   "name": "🇺🇸 US | 106ms | 75.2Mbps | #73",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 106,
-   "down": 75.2,
-   "up": 39.9,
-   "named_link": "vmess://eyJhZGQiOiAiMzguNjQuMTM4LjE3MyIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEZERERDRSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTA2bXMgfCA3NS4yTWJwcyB8ICM3MyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogbnVsbCwgInYiOiBudWxsfQ=="
-  },
-  {
-   "rank": 74,
-   "name": "🇺🇸 US | 77ms | 61.6Mbps | #74",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 77,
-   "down": 61.6,
-   "up": 86.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.61.5:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2077ms%20%7C%2061.6Mbps%20%7C%20%2374"
-  },
-  {
-   "rank": 75,
-   "name": "🇺🇸 US | 89ms | 58.4Mbps | #75",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 89,
-   "down": 58.4,
-   "up": 88.5,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2089ms%20%7C%2058.4Mbps%20%7C%20%2375"
-  },
-  {
-   "rank": 76,
-   "name": "🇺🇸 US | 78ms | 50.5Mbps | #76",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 78,
-   "down": 50.5,
-   "up": 41.9,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.64.138.119:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2078ms%20%7C%2050.5Mbps%20%7C%20%2376"
-  },
-  {
-   "rank": 77,
-   "name": "🇨🇦 CA | 93ms | 42.4Mbps | #77",
-   "proto": "vmess",
-   "cc": "CA",
-   "delay": 93,
-   "down": 42.4,
-   "up": 95.1,
-   "named_link": "vmess://eyJhZGQiOiAiMjMuMTYyLjIwMC4xOTgiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjE4MDAwIiwgInBzIjogIvCfh6jwn4emIENBIHwgOTNtcyB8IDQyLjRNYnBzIHwgIzc3IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIyMy4xNjIuMjAwLjE5OCIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9"
-  },
-  {
-   "rank": 78,
-   "name": "🇨🇦 CA | 92ms | 38.4Mbps | #78",
-   "proto": "vmess",
-   "cc": "CA",
-   "delay": 92,
-   "down": 38.4,
-   "up": 88.4,
-   "named_link": "vmess://eyJhZGQiOiAiMTM0LjE5NS4xOTYuMjExIiwgImFpZCI6IDAsICJob3N0IjogIjEzNC4xOTUuMTk2LjIxMSIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAibmFtZSI6ICJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCA4NzQ4NjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDE4MDAwLCAicHMiOiAi8J+HqPCfh6YgQ0EgfCA5Mm1zIHwgMzguNE1icHMgfCAjNzgiLCAic2N5IjogImF1dG8iLCAic25pIjogIjEzNC4xOTUuMTk2LjIxMSIsICJ0bHMiOiAibm9uZSIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0="
-  },
-  {
-   "rank": 79,
-   "name": "🇨🇦 CA | 94ms | 38.4Mbps | #79",
-   "proto": "vmess",
-   "cc": "CA",
-   "delay": 94,
-   "down": 38.4,
-   "up": 93.5,
-   "named_link": "vmess://eyJhZGQiOiAiMjMuMTYyLjIwMC4xOTgiLCAiYWlkIjogMCwgImhvc3QiOiAibGVhcm4uaGVhbHRoY2FyZWpvYnNodWJlbmhhbmNlbWVkaWNhbHByb2Zlc3Npb25hbHNraWxsc3RvZGF5LmNvbSIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICLwn4eo8J+HpiBDQSB8IDk0bXMgfCAzOC40TWJwcyB8ICM3OSIsICJzbmkiOiAibGVhcm4uaGVhbHRoY2FyZWpvYnNodWJlbmhhbmNlbWVkaWNhbHByb2Zlc3Npb25hbHNraWxsc3RvZGF5LmNvbSIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
-  },
-  {
-   "rank": 80,
-   "name": "🇺🇸 US | 77ms | 17.7Mbps | #80",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 77,
-   "down": 17.7,
-   "up": 107.4,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@62.169.132.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2077ms%20%7C%2017.7Mbps%20%7C%20%2380"
-  },
-  {
-   "rank": 81,
-   "name": "🇺🇸 US | 113ms | #81",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 113,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.154.136.150:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20113ms%20%7C%20%2381"
-  },
-  {
-   "rank": 82,
-   "name": "🇺🇸 US | 113ms | #82",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 113,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiNDAuMjcuMjE2LjYwIiwgImFpZCI6IDAsICJob3N0IjogInhtZmhscHkuY29tIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMTEzNzEiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTNtcyB8ICM4MiIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0="
-  },
-  {
-   "rank": 83,
-   "name": "🇺🇸 US | 113ms | #83",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 113,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMzguNjQuMTM4LjE5MCIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDdEQ0M1MSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTEzbXMgfCAjODMiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
-  },
-  {
-   "rank": 84,
-   "name": "🇺🇸 US | 113ms | #84",
-   "proto": "vless·reality",
-   "cc": "US",
-   "delay": 113,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@162.251.61.205:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20113ms%20%7C%20%2384"
-  },
-  {
-   "rank": 85,
-   "name": "🇨🇦 CA | 114ms | #85",
-   "proto": "vless·reality",
-   "cc": "CA",
-   "delay": 114,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.142:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%20114ms%20%7C%20%2385"
-  },
-  {
-   "rank": 86,
-   "name": "🇺🇸 US | 114ms | #86",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 114,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMTYyLjI1MS42MS41IiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNEQ2RkI0IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIvIiwgInBvcnQiOiAxMjcwLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTRtcyB8ICM4NiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogbnVsbCwgInYiOiBudWxsfQ=="
-  },
-  {
-   "rank": 87,
-   "name": "🇨🇦 CA | 114ms | #87",
-   "proto": "vmess",
-   "cc": "CA",
-   "delay": 114,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi43OCIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgRUQ2RjgwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIvIiwgInBvcnQiOiAxMTM3MSwgInBzIjogIvCfh6jwn4emIENBIHwgMTE0bXMgfCAjODciLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
-  },
-  {
-   "rank": 88,
-   "name": "🇺🇸 US | 115ms | #88",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 115,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@157.254.251.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20115ms%20%7C%20%2388"
-  },
-  {
-   "rank": 89,
-   "name": "🇺🇸 US | 115ms | #89",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 115,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTE1bXMgfCAjODkiLCAiYWRkIjogIjE2OS4xOTcuMTQxLjEzNyIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6ICIiLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBCODczQ0EifQ=="
-  },
-  {
-   "rank": 90,
-   "name": "🇨🇦 CA | 115ms | #90",
-   "proto": "vmess",
-   "cc": "CA",
-   "delay": 115,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi4xMzQiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMjcwLCAicHMiOiAi8J+HqPCfh6YgQ0EgfCAxMTVtcyB8ICM5MCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgIm5hbWUiOiAiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgODdBNkM2In0="
-  },
-  {
-   "rank": 91,
-   "name": "🇺🇸 US | 116ms | #91",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 116,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTZtcyB8ICM5MSIsICJhZGQiOiAiNDAuMjcuMjE2LjY5IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
-  },
-  {
-   "rank": 92,
-   "name": "🇺🇸 US | 116ms | #92",
-   "proto": "shadowsocks",
-   "cc": "US",
-   "delay": 116,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.88.62.67:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20116ms%20%7C%20%2392"
-  },
-  {
-   "rank": 93,
-   "name": "🇺🇸 US | 116ms | #93",
-   "proto": "vmess",
-   "cc": "US",
-   "delay": 116,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMzguNjQuMTM4LjEzOCIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEFEODk1QyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTE2bXMgfCAjOTMiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
-  },
-  {
-   "rank": 94,
-   "name": "🇨🇦 CA | 117ms | #94",
-   "proto": "vless·reality",
-   "cc": "CA",
-   "delay": 117,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.61:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%20117ms%20%7C%20%2394"
-  },
-  {
-   "rank": 95,
-   "name": "🇺🇸 US | 117ms | #95",
+   "rank": 18,
+   "name": "🇺🇸 US | 117ms | 176Mbps | #18",
    "proto": "vmess",
    "cc": "US",
    "delay": 117,
-   "down": 0.0,
-   "up": 0.0,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTE3bXMgfCAjOTUiLCAiYWRkIjogIjY3LjIyMC43My4xMzkiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAiIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgOEM3RDk2In0="
+   "down": 176.0,
+   "up": 118.7,
+   "named_link": "vmess://eyJhZGQiOiAiNjIuOTMuMTc2LjEwIiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRDA4RkE3IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIvIiwgInBvcnQiOiAxMjcwLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTdtcyB8IDE3Nk1icHMgfCAjMTgiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
   },
   {
-   "rank": 96,
-   "name": "🇺🇸 US | 118ms | #96",
+   "rank": 19,
+   "name": "🇺🇸 US | 87ms | 170.9Mbps | #19",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 87,
+   "down": 170.9,
+   "up": 7.9,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.161.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2087ms%20%7C%20170.9Mbps%20%7C%20%2319"
+  },
+  {
+   "rank": 20,
+   "name": "🇺🇸 US | 48ms | 154.3Mbps | #20",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 48,
+   "down": 154.3,
+   "up": 22.1,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.39:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2048ms%20%7C%20154.3Mbps%20%7C%20%2320"
+  },
+  {
+   "rank": 21,
+   "name": "🇺🇸 US | 37ms | 147.3Mbps | #21",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 37,
+   "down": 147.3,
+   "up": 149.7,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.45:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2037ms%20%7C%20147.3Mbps%20%7C%20%2321"
+  },
+  {
+   "rank": 22,
+   "name": "🇺🇸 US | 88ms | 147.8Mbps | #22",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 88,
+   "down": 147.8,
+   "up": 101.9,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.216:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2088ms%20%7C%20147.8Mbps%20%7C%20%2322"
+  },
+  {
+   "rank": 23,
+   "name": "🇺🇸 US | 108ms | 146.1Mbps | #23",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 108,
+   "down": 146.1,
+   "up": 2.0,
+   "named_link": "vmess://eyJhZGQiOiAiMTYyLjI1MS42MC45NyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMDhtcyB8IDE0Ni4xTWJwcyB8ICMyMyIsICJzY3kiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
+  },
+  {
+   "rank": 24,
+   "name": "🇺🇸 US | 38ms | 135.6Mbps | #24",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 38,
+   "down": 135.6,
+   "up": 101.1,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.140:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2038ms%20%7C%20135.6Mbps%20%7C%20%2324"
+  },
+  {
+   "rank": 25,
+   "name": "🇺🇸 US | 127ms | 145.6Mbps | #25",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 127,
+   "down": 145.6,
+   "up": 101.7,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.52:52014?flow=xtls-rprx-vision&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20127ms%20%7C%20145.6Mbps%20%7C%20%2325"
+  },
+  {
+   "rank": 26,
+   "name": "🇺🇸 US | 80ms | 137.1Mbps | #26",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 80,
+   "down": 137.1,
+   "up": 87.1,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.121:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2080ms%20%7C%20137.1Mbps%20%7C%20%2326"
+  },
+  {
+   "rank": 27,
+   "name": "🇺🇸 US | 100ms | 139.6Mbps | #27",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 100,
+   "down": 139.6,
+   "up": 61.5,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.20:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20100ms%20%7C%20139.6Mbps%20%7C%20%2327"
+  },
+  {
+   "rank": 28,
+   "name": "🇨🇦 CA | 112ms | 140.6Mbps | #28",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 112,
+   "down": 140.6,
+   "up": 50.6,
+   "named_link": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi4yMjQiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCBCNTlBODEiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4eo8J+HpiBDQSB8IDExMm1zIHwgMTQwLjZNYnBzIHwgIzI4IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9"
+  },
+  {
+   "rank": 29,
+   "name": "🇨🇦 CA | 122ms | 141.7Mbps | #29",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 122,
+   "down": 141.7,
+   "up": 10.8,
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6YgQ0EgfCAxMjJtcyB8IDE0MS43TWJwcyB8ICMyOSIsICJhZGQiOiAiMTc4LjkzLjIxMi43OCIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0="
+  },
+  {
+   "rank": 30,
+   "name": "🇨🇦 CA | 119ms | 140.1Mbps | #30",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 119,
+   "down": 140.1,
+   "up": 22.6,
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6YgQ0EgfCAxMTltcyB8IDE0MC4xTWJwcyB8ICMzMCIsICJhZGQiOiAiMTc4LjkzLjIxMi4xNzAiLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0="
+  },
+  {
+   "rank": 31,
+   "name": "🇨🇦 CA | 116ms | 138.4Mbps | #31",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 116,
+   "down": 138.4,
+   "up": 86.7,
+   "named_link": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi4xODgiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogInhtZmhscHkuY29tIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDJDOEMyMSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh6jwn4emIENBIHwgMTE2bXMgfCAxMzguNE1icHMgfCAjMzEiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
+  },
+  {
+   "rank": 32,
+   "name": "🇺🇸 US | 118ms | 133.5Mbps | #32",
    "proto": "vmess",
    "cc": "US",
    "delay": 118,
+   "down": 133.5,
+   "up": 109.9,
+   "named_link": "vmess://eyJhZGQiOiAiNDAuMjcuMjE2Ljc4IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAicG9ydCI6ICIxMTM3MSIsICJwcyI6ICLwn4e68J+HuCBVUyB8IDExOG1zIHwgMTMzLjVNYnBzIHwgIzMyIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0="
+  },
+  {
+   "rank": 33,
+   "name": "🇺🇸 US | 116ms | 130.5Mbps | #33",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 116,
+   "down": 130.5,
+   "up": 92.8,
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTZtcyB8IDEzMC41TWJwcyB8ICMzMyIsICJhZGQiOiAiNDAuMjcuMjE2LjUzIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9"
+  },
+  {
+   "rank": 34,
+   "name": "🇺🇸 US | 82ms | 126.4Mbps | #34",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 82,
+   "down": 126.4,
+   "up": 68.1,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.121.171:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2082ms%20%7C%20126.4Mbps%20%7C%20%2334"
+  },
+  {
+   "rank": 35,
+   "name": "🇺🇸 US | 86ms | 124.6Mbps | #35",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 86,
+   "down": 124.6,
+   "up": 99.7,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@40.27.216.81:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2086ms%20%7C%20124.6Mbps%20%7C%20%2335"
+  },
+  {
+   "rank": 36,
+   "name": "🇨🇦 CA | 117ms | 127.9Mbps | #36",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 117,
+   "down": 127.9,
+   "up": 49.5,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh6jwn4emIENBIHwgMTE3bXMgfCAxMjcuOU1icHMgfCAjMzYiLCAiYWRkIjogIjE3OC45My4yMTIuOTgiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiBudWxsLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCBCQkVCRDAifQ=="
+  },
+  {
+   "rank": 37,
+   "name": "🇨🇦 CA | 117ms | 126Mbps | #37",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 117,
+   "down": 126.0,
+   "up": 22.9,
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6YgQ0EgfCAxMTdtcyB8IDEyNk1icHMgfCAjMzciLCAiYWRkIjogIjE3OC45My4yMTIuMTUyIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInJhdyIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9"
+  },
+  {
+   "rank": 38,
+   "name": "🇨🇦 CA | 123ms | 126.4Mbps | #38",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 123,
+   "down": 126.4,
+   "up": 93.4,
+   "named_link": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi4xMzIiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogInhtZmhscHkuY29tIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDA4OTkzOCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTEzNzEsICJwcyI6ICLwn4eo8J+HpiBDQSB8IDEyM21zIHwgMTI2LjRNYnBzIHwgIzM4IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9"
+  },
+  {
+   "rank": 39,
+   "name": "🇨🇦 CA | 129ms | 126.6Mbps | #39",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 129,
+   "down": 126.6,
+   "up": 47.5,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh6jwn4emIENBIHwgMTI5bXMgfCAxMjYuNk1icHMgfCAjMzkiLCAiYWRkIjogIjE3OC45My4yMTIuODAiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCBCMDkzMkQifQ=="
+  },
+  {
+   "rank": 40,
+   "name": "🇺🇸 US | 118ms | 124.9Mbps | #40",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 118,
+   "down": 124.9,
+   "up": 2.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20118ms%20%7C%20124.9Mbps%20%7C%20%2340"
+  },
+  {
+   "rank": 41,
+   "name": "🇨🇦 CA | 113ms | 124.1Mbps | #41",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 113,
+   "down": 124.1,
+   "up": 99.4,
+   "named_link": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi4xNDEiLCAiYWlkIjogIjAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicG9ydCI6IDExMzcxLCAicHMiOiAi8J+HqPCfh6YgQ0EgfCAxMTNtcyB8IDEyNC4xTWJwcyB8ICM0MSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAibmFtZSI6ICJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCA5MDQ3REEifQ=="
+  },
+  {
+   "rank": 42,
+   "name": "🇺🇸 US | 87ms | 120.7Mbps | #42",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 87,
+   "down": 120.7,
+   "up": 73.9,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.134:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2087ms%20%7C%20120.7Mbps%20%7C%20%2342"
+  },
+  {
+   "rank": 43,
+   "name": "🇨🇦 CA | 122ms | 124.4Mbps | #43",
+   "proto": "vless·reality",
+   "cc": "CA",
+   "delay": 122,
+   "down": 124.4,
+   "up": 68.6,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.187:52014?security=reality&type=raw&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%20122ms%20%7C%20124.4Mbps%20%7C%20%2343"
+  },
+  {
+   "rank": 44,
+   "name": "🇺🇸 US | 102ms | 121.6Mbps | #44",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 102,
+   "down": 121.6,
+   "up": 10.9,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.110:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20102ms%20%7C%20121.6Mbps%20%7C%20%2344"
+  },
+  {
+   "rank": 45,
+   "name": "🇺🇸 US | 47ms | 115.4Mbps | #45",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 47,
+   "down": 115.4,
+   "up": 136.5,
+   "named_link": "vmess://eyJhZGQiOiAiMzguMTA3LjIyNi4xNTQiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwM0Y4MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4e68J+HuCBVUyB8IDQ3bXMgfCAxMTUuNE1icHMgfCAjNDUiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
+  },
+  {
+   "rank": 46,
+   "name": "🇨🇦 CA | 132ms | 122.5Mbps | #46",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 132,
+   "down": 122.5,
+   "up": 64.8,
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6YgQ0EgfCAxMzJtcyB8IDEyMi41TWJwcyB8ICM0NiIsICJhZGQiOiAiMTc4LjkzLjIxMi44MCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
+  },
+  {
+   "rank": 47,
+   "name": "🇺🇸 US | 142ms | 122.3Mbps | #47",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 142,
+   "down": 122.3,
+   "up": 2.0,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTQybXMgfCAxMjIuM01icHMgfCAjNDciLCAiYWRkIjogIjg3LjI0OS4xMzQuMTY4IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogInhtZmhscHkuY29tIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNERBMTM4In0="
+  },
+  {
+   "rank": 48,
+   "name": "🇺🇸 US | 140ms | 118.5Mbps | #48",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 140,
+   "down": 118.5,
+   "up": 44.0,
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxNDBtcyB8IDExOC41TWJwcyB8ICM0OCIsICJhZGQiOiAiNjIuMTY5LjEzMi44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9"
+  },
+  {
+   "rank": 49,
+   "name": "🇺🇸 US | 107ms | 113.5Mbps | #49",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 107,
+   "down": 113.5,
+   "up": 11.9,
+   "named_link": "vmess://eyJhZGQiOiAiNjcuMjIwLjczLjIxMSIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4e68J+HuCBVUyB8IDEwN21zIHwgMTEzLjVNYnBzIHwgIzQ5IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBDOUM3NUEiLCAic2N5IjogImF1dG8ifQ=="
+  },
+  {
+   "rank": 50,
+   "name": "🇺🇸 US | 126ms | 113.7Mbps | #50",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 126,
+   "down": 113.7,
+   "up": 79.2,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@148.72.132.155:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20126ms%20%7C%20113.7Mbps%20%7C%20%2350"
+  },
+  {
+   "rank": 51,
+   "name": "🇺🇸 US | 99ms | 108.6Mbps | #51",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 99,
+   "down": 108.6,
+   "up": 79.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@162.251.62.31:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2099ms%20%7C%20108.6Mbps%20%7C%20%2351"
+  },
+  {
+   "rank": 52,
+   "name": "🇺🇸 US | 120ms | 110.4Mbps | #52",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 120,
+   "down": 110.4,
+   "up": 31.7,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTIwbXMgfCAxMTAuNE1icHMgfCAjNTIiLCAiYWRkIjogIjE2Mi4yNTEuNjAuMTEiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAiIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNUJDMkZGIn0="
+  },
+  {
+   "rank": 53,
+   "name": "🇺🇸 US | 98ms | 108.2Mbps | #53",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 98,
+   "down": 108.2,
+   "up": 35.4,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.74.193:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2098ms%20%7C%20108.2Mbps%20%7C%20%2353"
+  },
+  {
+   "rank": 54,
+   "name": "🇺🇸 US | 143ms | 110.1Mbps | #54",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 143,
+   "down": 110.1,
+   "up": 65.5,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTQzbXMgfCAxMTAuMU1icHMgfCAjNTQiLCAiYWRkIjogIjE3My4yMzIuMTgyLjE1MCIsICJwb3J0IjogMTEzNzEsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAiIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQjBGNDY3In0="
+  },
+  {
+   "rank": 55,
+   "name": "🇺🇸 US | 144ms | 107.9Mbps | #55",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 144,
+   "down": 107.9,
+   "up": 63.5,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.115:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20144ms%20%7C%20107.9Mbps%20%7C%20%2355"
+  },
+  {
+   "rank": 56,
+   "name": "🇺🇸 US | 157ms | 108.5Mbps | #56",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 157,
+   "down": 108.5,
+   "up": 76.8,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.124:52014?security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20157ms%20%7C%20108.5Mbps%20%7C%20%2356"
+  },
+  {
+   "rank": 57,
+   "name": "🇺🇸 US | 124ms | 104.4Mbps | #57",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 124,
+   "down": 104.4,
+   "up": 44.0,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.40.57.135:52014?alpn=h3&flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20124ms%20%7C%20104.4Mbps%20%7C%20%2357"
+  },
+  {
+   "rank": 58,
+   "name": "🇺🇸 US | 134ms | 104.9Mbps | #58",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 134,
+   "down": 104.9,
+   "up": 28.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.182.239:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20134ms%20%7C%20104.9Mbps%20%7C%20%2358"
+  },
+  {
+   "rank": 59,
+   "name": "🇺🇸 US | 112ms | 100.1Mbps | #59",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 112,
+   "down": 100.1,
+   "up": 58.2,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.88.62.120:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20112ms%20%7C%20100.1Mbps%20%7C%20%2359"
+  },
+  {
+   "rank": 60,
+   "name": "🇺🇸 US | 147ms | 99.1Mbps | #60",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 147,
+   "down": 99.1,
+   "up": 72.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.90:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20147ms%20%7C%2099.1Mbps%20%7C%20%2360"
+  },
+  {
+   "rank": 61,
+   "name": "🇺🇸 US | 146ms | 98.6Mbps | #61",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 146,
+   "down": 98.6,
+   "up": 79.3,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.234:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20146ms%20%7C%2098.6Mbps%20%7C%20%2361"
+  },
+  {
+   "rank": 62,
+   "name": "🇺🇸 US | 162ms | 99.4Mbps | #62",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 162,
+   "down": 99.4,
+   "up": 78.5,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.54:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20162ms%20%7C%2099.4Mbps%20%7C%20%2362"
+  },
+  {
+   "rank": 63,
+   "name": "🇺🇸 US | 121ms | 92.4Mbps | #63",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 121,
+   "down": 92.4,
+   "up": 26.3,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.27.183:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20121ms%20%7C%2092.4Mbps%20%7C%20%2363"
+  },
+  {
+   "rank": 64,
+   "name": "🇺🇸 US | 116ms | 81.7Mbps | #64",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 116,
+   "down": 81.7,
+   "up": 11.1,
+   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTE2bXMgfCA4MS43TWJwcyB8ICM2NCIsICJhZGQiOiAiMTY5LjE5Ny4xNDEuMjMxIiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogIiIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDNBQTVGQyJ9"
+  },
+  {
+   "rank": 65,
+   "name": "🇺🇸 US | 167ms | 78.7Mbps | #65",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 167,
+   "down": 78.7,
+   "up": 51.3,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@66.163.114.236:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20167ms%20%7C%2078.7Mbps%20%7C%20%2365"
+  },
+  {
+   "rank": 66,
+   "name": "🇺🇸 US | 618ms | 107.7Mbps | #66",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 618,
+   "down": 107.7,
+   "up": 89.3,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.214.215.218:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20618ms%20%7C%20107.7Mbps%20%7C%20%2366"
+  },
+  {
+   "rank": 67,
+   "name": "🇺🇸 US | 183ms | 70.5Mbps | #67",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 183,
+   "down": 70.5,
+   "up": 4.5,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.64.138.108:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20183ms%20%7C%2070.5Mbps%20%7C%20%2367"
+  },
+  {
+   "rank": 68,
+   "name": "🇺🇸 US | 69ms | 45.6Mbps | #68",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 69,
+   "down": 45.6,
+   "up": 8.8,
+   "named_link": "vmess://eyJhZGQiOiAiNjcuMjIwLjk1LjMiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCA2OW1zIHwgNDUuNk1icHMgfCAjNjgiLCAic25pIjogImRvd24tY2RuLmRpbmd0YWxrLmNvbSIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
+  },
+  {
+   "rank": 69,
+   "name": "🇨🇦 CA | 2719ms | 137.3Mbps | #69",
+   "proto": "vless·reality",
+   "cc": "CA",
+   "delay": 2719,
+   "down": 137.3,
+   "up": 74.7,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.16:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%7C%202719ms%20%7C%20137.3Mbps%20%7C%20%2369"
+  },
+  {
+   "rank": 70,
+   "name": "🇺🇸 US | 133ms | 36.5Mbps | #70",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 133,
+   "down": 36.5,
+   "up": 95.5,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@142.214.215.218:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20133ms%20%7C%2036.5Mbps%20%7C%20%2370"
+  },
+  {
+   "rank": 71,
+   "name": "🇺🇸 US | 104ms | 28.8Mbps | #71",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 104,
+   "down": 28.8,
+   "up": 5.2,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.224:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20104ms%20%7C%2028.8Mbps%20%7C%20%2371"
+  },
+  {
+   "rank": 72,
+   "name": "🇺🇸 US | 78ms | 25.9Mbps | #72",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 78,
+   "down": 25.9,
+   "up": 3.5,
+   "named_link": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:4444#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2078ms%20%7C%2025.9Mbps%20%7C%20%2372"
+  },
+  {
+   "rank": 73,
+   "name": "🇺🇸 US | 115ms | 7.6Mbps | #73",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 115,
+   "down": 7.6,
+   "up": 90.0,
+   "named_link": "vmess://eyJhZGQiOiAiNDAuMjcuMjE2LjY5IiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBBRDVDNUEiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDExMzcxLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMTVtcyB8IDcuNk1icHMgfCAjNzMiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
+  },
+  {
+   "rank": 74,
+   "name": "🇺🇸 US | 2967ms | 20.8Mbps | #74",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 2967,
+   "down": 20.8,
+   "up": 29.4,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.139:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%202967ms%20%7C%2020.8Mbps%20%7C%20%2374"
+  },
+  {
+   "rank": 75,
+   "name": "🇺🇸 US | 69ms | 3.7Mbps | #75",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 69,
+   "down": 3.7,
+   "up": 4.0,
+   "named_link": "vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?security=reality&type=raw&alpn=h2%2Chttp%2F1.1&sni=aws.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2069ms%20%7C%203.7Mbps%20%7C%20%2375"
+  },
+  {
+   "rank": 76,
+   "name": "🏳️ NULL | 55ms | #76",
+   "proto": "shadowsocks",
+   "cc": "NULL",
+   "delay": 55,
    "down": 0.0,
    "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMzguMTI4LjY2LjExOSIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDY1QzU5NyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTE4bXMgfCAjOTYiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.122.95:19999#%F0%9F%8F%B3%EF%B8%8F%20NULL%20%7C%2055ms%20%7C%20%2376"
+  },
+  {
+   "rank": 77,
+   "name": "🏳️ NULL | 89ms | #77",
+   "proto": "shadowsocks",
+   "cc": "NULL",
+   "delay": 89,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.121.2:19999#%F0%9F%8F%B3%EF%B8%8F%20NULL%20%7C%2089ms%20%7C%20%2377"
+  },
+  {
+   "rank": 78,
+   "name": "🇨🇦 CA | 93ms | #78",
+   "proto": "vmess",
+   "cc": "CA",
+   "delay": 93,
+   "down": 0.0,
+   "up": 61.0,
+   "named_link": "vmess://eyJhZGQiOiAiMTM0LjE5NS4xOTYuMjExIiwgImFpZCI6IDAsICJob3N0IjogImNvdXJzZXMuZXhwbG9yZWNyZWF0aXZlam9ic2FuZGVuaGFuY2V5b3VyY2FyZWVycG9ydGZvbGlvLmNvbSIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICLwn4eo8J+HpiBDQSB8IDkzbXMgfCAjNzgiLCAic25pIjogImNvdXJzZXMuZXhwbG9yZWNyZWF0aXZlam9ic2FuZGVuaGFuY2V5b3VyY2FyZWVycG9ydGZvbGlvLmNvbSIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
+  },
+  {
+   "rank": 79,
+   "name": "🇺🇸 US | 95ms | #79",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 95,
+   "down": 0.0,
+   "up": 120.1,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.116.32.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%2095ms%20%7C%20%2379"
+  },
+  {
+   "rank": 80,
+   "name": "🇺🇸 US | 132ms | #80",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 132,
+   "down": 0.0,
+   "up": 2.0,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.16:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20132ms%20%7C%20%2380"
+  },
+  {
+   "rank": 81,
+   "name": "🇺🇸 US | 147ms | #81",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 147,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vmess://eyJhZGQiOiAiMzguNjQuMTM4LjE0OSIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTQ3bXMgfCAjODEiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDg2MUY2MyJ9"
+  },
+  {
+   "rank": 82,
+   "name": "🇺🇸 US | 147ms | #82",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 147,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.115:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20147ms%20%7C%20%2382"
+  },
+  {
+   "rank": 83,
+   "name": "🇺🇸 US | 148ms | #83",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 148,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.64.138.149:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20148ms%20%7C%20%2383"
+  },
+  {
+   "rank": 84,
+   "name": "🇺🇸 US | 148ms | #84",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 148,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.156:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20148ms%20%7C%20%2384"
+  },
+  {
+   "rank": 85,
+   "name": "🇺🇸 US | 149ms | #85",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 149,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.237:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20149ms%20%7C%20%2385"
+  },
+  {
+   "rank": 86,
+   "name": "🇺🇸 US | 149ms | #86",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 149,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxNDltcyB8ICM4NiIsICJhZGQiOiAiMTU3LjI1NC4yNTEuMTUiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9"
+  },
+  {
+   "rank": 87,
+   "name": "🇺🇸 US | 150ms | #87",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 150,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.181:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20150ms%20%7C%20%2387"
+  },
+  {
+   "rank": 88,
+   "name": "🇺🇸 US | 151ms | #88",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 151,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vmess://eyJhZGQiOiAiMzguOTEuMTA3LjQ5IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLz9URUxFR1JBTS0tQjJIdWItQjJIdWItQjJIdWItQjJIdWItQjJIdWItQjJIdWItQjJIdWItQjJIdWItQjJIdWItQjJIdWItLVRFTEVHUkFNIiwgInBjcyI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICLwn4e68J+HuCBVUyB8IDE1MW1zIHwgIzg4IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIzOC45MS4xMDcuNDkiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ=="
+  },
+  {
+   "rank": 89,
+   "name": "🇺🇸 US | 151ms | #89",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 151,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.177.118:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20151ms%20%7C%20%2389"
+  },
+  {
+   "rank": 90,
+   "name": "🇺🇸 US | 152ms | #90",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 152,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vmess://eyJhZGQiOiAiMTczLjIzMi4xODIuNTMiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMTI3MCIsICJwcyI6ICLwn4e68J+HuCBVUyB8IDE1Mm1zIHwgIzkwIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
+  },
+  {
+   "rank": 91,
+   "name": "🇺🇸 US | 152ms | #91",
+   "proto": "shadowsocks",
+   "cc": "US",
+   "delay": 152,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.99:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20152ms%20%7C%20%2391"
+  },
+  {
+   "rank": 92,
+   "name": "🇺🇸 US | 153ms | #92",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 153,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vmess://eyJhZGQiOiAiMTczLjIzMi4xODIuMTciLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMUVDNjNBIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4e68J+HuCBVUyB8IDE1M21zIHwgIzkyIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
+  },
+  {
+   "rank": 93,
+   "name": "🇺🇸 US | 153ms | #93",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 153,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.178:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20153ms%20%7C%20%2393"
+  },
+  {
+   "rank": 94,
+   "name": "🇺🇸 US | 154ms | #94",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 154,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.116.32.16:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&spx=%2F&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20154ms%20%7C%20%2394"
+  },
+  {
+   "rank": 95,
+   "name": "🇺🇸 US | 155ms | #95",
+   "proto": "vmess",
+   "cc": "US",
+   "delay": 155,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vmess://eyJhZGQiOiAiMjA3LjIxMC4xMjUuMjQiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogInhtZmhscHkuY29tIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDE2RjVDRiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTEzNzEsICJwcyI6ICLwn4e68J+HuCBVUyB8IDE1NW1zIHwgIzk1IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9"
+  },
+  {
+   "rank": 96,
+   "name": "🇺🇸 US | 158ms | #96",
+   "proto": "vless·reality",
+   "cc": "US",
+   "delay": 158,
+   "down": 0.0,
+   "up": 0.0,
+   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.133:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20158ms%20%7C%20%2396"
   },
   {
    "rank": 97,
-   "name": "🇺🇸 US | 120ms | #97",
-   "proto": "vless·reality",
+   "name": "🇺🇸 US | 159ms | #97",
+   "proto": "shadowsocks",
    "cc": "US",
-   "delay": 120,
+   "delay": 159,
    "down": 0.0,
    "up": 0.0,
-   "named_link": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.25:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20120ms%20%7C%20%2397"
+   "named_link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.71.29:19999#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20159ms%20%7C%20%2397"
   },
   {
    "rank": 98,
-   "name": "🇺🇸 US | 120ms | #98",
+   "name": "🇺🇸 US | 160ms | #98",
    "proto": "vmess",
    "cc": "US",
-   "delay": 120,
+   "delay": 160,
    "down": 0.0,
    "up": 0.0,
-   "named_link": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7rwn4e4IFVTIHwgMTIwbXMgfCAjOTgiLCAiYWRkIjogIjM4LjkxLjEwNi4xODIiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAiIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMENCRkNEIn0="
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxNjBtcyB8ICM5OCIsICJhZGQiOiAiOTIuMTEzLjE5NC4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0="
   },
   {
    "rank": 99,
-   "name": "🇺🇸 US | 120ms | #99",
-   "proto": "vmess",
+   "name": "🇺🇸 US | 161ms | #99",
+   "proto": "shadowsocks",
    "cc": "US",
-   "delay": 120,
+   "delay": 161,
    "down": 0.0,
    "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMzguOTEuMTA2LjEzIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxMjBtcyB8ICM5OSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIifQ=="
+   "named_link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20161ms%20%7C%20%2399"
   },
   {
    "rank": 100,
-   "name": "🇨🇦 CA | 120ms | #100",
+   "name": "🇺🇸 US | 162ms | #100",
    "proto": "vmess",
-   "cc": "CA",
-   "delay": 120,
+   "cc": "US",
+   "delay": 162,
    "down": 0.0,
    "up": 0.0,
-   "named_link": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi4xNTAiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogInhtZmhscHkuY29tIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogIkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDdBNTEzMiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTEzNzEsICJwcyI6ICLwn4eo8J+HpiBDQSB8IDEyMG1zIHwgIzEwMCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogbnVsbCwgInYiOiBudWxsfQ=="
+   "named_link": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7ggVVMgfCAxNjJtcyB8ICMxMDAiLCAiYWRkIjogIjE3My4yNDkuMTY0LjMzIiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
   }
  ]
 }
